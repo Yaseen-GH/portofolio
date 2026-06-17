@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Favorite Games</title>
+</head>
+<body>
+    <h1>My name is Yaseen and these are my favourite Games</h1>
+    <p>am....</p>
+    <hr>
+    <h4>This is my list of my favourite Games</h4>
+    <img src="https://www.timeextension.com/guides/best-rare-games-ranked-by-you" 
+    alt="this is a list of my favorite shows" width="300px">
+    <ol>
+        <li>grand theft auto:san anderas</li>
+        <li>Tomb Raider (2013)</li>
+        <li>Katana Zero</li>
+        <li>Bendy and the ink machine & Dark revival</li>
+        <li>CSgo</li>
+        <li>Minecraft</li>
+        <li>limbo</li>
+        <li>Ena dream bbq</li>
+        <li>DETROIT become Human</li>
+        <li>Call of Duty</li>
+        <li>Outlast</li>
+        <li>Hotline miami</li>
+        <li>Battlefield</li>
+        <li>Red Dead Redembtion 2</li>
+        <li>Resident evill 4</li>
+    </ol>
+    <hr> 
+    <h3>Games Details</h3>
+        <tr>
+            <th>Game</th>
+            <th>Type</th>
+            <th>Year</th>
+        </tr>
+        <tr><td>GTA San Andreas</td><td>Open World</td><td>2004</td></tr>
+        <tr><td>Tomb Raider (2013)</td><td>Adventure</td><td>2013</td></tr>
+        <tr><td>Katana Zero</td><td>Action / Indie</td><td>2019</td></tr>
+        <tr><td>Bendy and the Ink Machine</td><td>Horror / Puzzle</td><td>2017</td></tr>
+        <tr><td>Bendy and the Dark Revival</td><td>Horror</td><td>2022</td></tr>
+        <tr><td>CS:GO</td><td>Shooter</td><td>2012</td></tr>
+        <tr><td>Minecraft</td><td>Sandbox</td><td>2011</td></tr>
+        <tr><td>Limbo</td><td>Puzzle / Indie</td><td>2010</td></tr>
+        <tr><td>Ena Dream BBQ</td><td>Indie</td><td>2023</td></tr>
+        <tr><td>Detroit Become Human</td><td>Story / Adventure</td><td>2018</td></tr>
+        <tr><td>Call of Duty</td><td>Shooter</td><td>2003</td></tr>
+        <tr><td>Outlast</td><td>Horror</td><td>2013</td></tr>
+        <tr><td>Hotline Miami</td><td>Action</td><td>2012</td></tr>
+        <tr><td>Battlefield</td><td>Shooter</td><td>2002</td></tr>
+        <tr><td>Red Dead Redemption 2</td><td>Open World</td><td>2018</td></tr>
+        <tr><td>Resident Evil 4</td><td>Horror</td><td>2005</td></tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,84 @@
+body {
+    background-color: peachpuff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: grey;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+    color: slateblue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav ul {
+    background-color: sandybrown;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: seashell;
+    padding: 14px;
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: papayawhip;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: olive;
+}
+
+img {
+    border-radius: 30px;
+    width: 100%;
+    max-width: 500px;
+    height: 300px;    
+    object-fit: cover; 
+    margin: 10px auto;
+    display: block;
+}
+
+div {
+    position: relative;
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    aspect-ratio: 16 / 9; 
+}
+
+div iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+table {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid honeydew;
+    border-collapse: collapse;
+}
+
+tr {
+    background: palegoldenrod;
+}
+
+th, td {
+    border: 1px solid honeydew;
+    vertical-align: top;
+    text-align: left;
+    padding: 10px; 
+    color: purple;
+}

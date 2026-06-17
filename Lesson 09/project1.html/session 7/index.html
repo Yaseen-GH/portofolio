@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel with me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video autoplay muted loop id="My-video">
+    <source src="pyramids.mp4" type="video/mp4">
+</video>
+
+<form action="">
+    <h1>prepare your next trip with me...</h1>
+    <p>please take a moment to get in touch, i will get back to you shortly</p>
+
+    <label for="name">Full name</label>
+    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+    <label for="the-email">Email Address</label>
+    <input type="email" id="the-email" name="mail" required placeholder="Enter your Email Address">
+
+    <label for="the-phone">Phone number</label>
+    <input type="tel" id="the-phone" name="phone" required placeholder="Enter your phone number">
+
+    <label>Gender</label>
+    <div>
+        <input type="radio" name="gender" id="male">
+        <label class="inline-label" for="male">Male</label>
+
+        <input type="radio" name="gender" id="female">
+        <label class="inline-label" for="female">Female</label>
+    </div>
+
+    <label for="arrival-date">Arriving date</label>
+    <input type="date" id="arrival-date" name="arrival-date">
+
+    <label for="departure-date">Departure date</label>
+    <input type="date" id="departure-date" name="departure-date">
+
+    <label for="passport">Passport</label>
+    <input type="file" id="passport">
+
+    <label for="visa">Visa</label>
+    <input type="file" id="visa">
+
+    <label for="Cities">Where would you like to travel?</label>
+    <select name="Cities" id="Cities">
+        <option value="">Choose one</option>
+        <option>Luxor</option>
+        <option>Cairo</option>
+        <option>Alexandria</option>
+        <option>Aswan</option>
+        <option>Ismailia</option>
+    </select>
+
+    <label>Services</label>
+    <div>
+        <input type="checkbox" id="tickets">
+        <label class="inline-label" for="tickets">Airline Tickets</label>
+
+        <input type="checkbox" id="guide">
+        <label class="inline-label" for="guide">Tour guide</label>
+
+        <input type="checkbox" id="car">
+        <label class="inline-label" for="car">Rental Car</label>
+
+        <input type="checkbox" id="hotel">
+        <label class="inline-label" for="hotel">Hotel Accommodations</label>
+    </div>
+
+    <input type="submit" value="submit">
+    <input type="reset" value="reset">
+</form>
+
+</body>
+</html>

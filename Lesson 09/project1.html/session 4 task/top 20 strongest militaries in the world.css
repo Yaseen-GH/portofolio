@@ -1,0 +1,12 @@
+.title {
+    color: blue;
+}
+
+.head-of-countries {
+    color: red;
+}
+.info-box {
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px 0;
+}
